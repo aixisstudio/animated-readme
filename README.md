@@ -57,7 +57,7 @@ Animated widgets to make your GitHub profile README pop
 ## 🎬 Caption templates
 
 ```markdown
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Security+engineer;Building+Snitch;Network+visibility+for+everyone" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Security+engineer;Building+Wiretap;Network+visibility+for+everyone" />
 ```
 
 Params: `font`, `size`, `duration`, `pause`, `color`, `lines=a;b;c`, `center`, `vCenter`, `multiline`, `repeat`.
@@ -78,7 +78,7 @@ Types: `waving`, `venom`, `slice`, `rect`, `soft`, `rounded`, `cylinder`, `shark
 - **Skyline**: `github.com/skyline` — your year as a 3D-printable city
 
 ---
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Snitch](https://github.com/aixisstudio/Snitch), the open-source application firewall.
+Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
 
 ## License
 
